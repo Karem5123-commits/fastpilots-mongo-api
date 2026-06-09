@@ -1,0 +1,12 @@
+{
+  "name": "fastpilots-mongo-api",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "express": "^4.21.2",
+    "mongodb": "^6.17.0"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
